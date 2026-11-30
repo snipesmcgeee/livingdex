@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "note": "US distributions only. Add or edit entries by hand; the scheduled checker appends new ones.",
   "events": [
     {
@@ -172,6 +172,32 @@
       "end": "2026-11-26",
       "shiny": false,
       "source": "https://www.serebii.net/news/2026/20-November-2026.shtml"
+    },
+    {
+      "id": "sv-baxcalibur-7star-2026",
+      "title": "7★ Tera Raid: Baxcalibur (Mightiest Mark)",
+      "game": "violet",
+      "keys": [
+        "baxcalibur"
+      ],
+      "how": "Poké Portal News → 7★ Tera Raid Battle event (one per save)",
+      "start": "2026-11-27",
+      "end": "2026-12-03",
+      "shiny": false,
+      "source": "https://pocketmonsters.net/news/9765"
+    },
+    {
+      "id": "sv-iron-leaves-raid-2026",
+      "title": "5★ Tera Raid: Iron Leaves (Violet; Walking Wake in Scarlet)",
+      "game": "violet",
+      "keys": [
+        "iron-leaves"
+      ],
+      "how": "Poké Portal News → 5★ Tera Raid Battle event (one per save)",
+      "start": "2026-12-04",
+      "end": "2027-01-07",
+      "shiny": false,
+      "source": "https://www.serebii.net/news/2026/27-November-2026.shtml"
     }
   ]
 }
