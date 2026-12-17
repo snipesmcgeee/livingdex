@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-17",
   "note": "US distributions only. Add or edit entries by hand; the scheduled checker appends new ones.",
   "events": [
     {
@@ -136,16 +136,16 @@
     },
     {
       "id": "za-shiny-yveltal-2026",
-      "title": "Shiny Yveltal (code TBA)",
+      "title": "Shiny Yveltal (code ENJ0YH0L1DAYS)",
       "game": "legendsza",
       "keys": [
         "yveltal"
       ],
-      "how": "Mystery Gift → Get with Code/Password (code to be announced)",
+      "how": "Mystery Gift → Get with Code/Password → ENJ0YH0L1DAYS",
       "start": "2026-12-10",
       "end": "2027-02-04",
       "shiny": true,
-      "source": "https://www.videogameschronicle.com/news/pokemon-legends-z-a-players-can-claim-2-free-shiny-legendaries/"
+      "source": "https://pocketmonsters.net/news/9801"
     },
     {
       "id": "sv-kommoo-7star-2026",
