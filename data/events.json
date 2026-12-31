@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-31",
   "note": "US distributions only. Add or edit entries by hand; the scheduled checker appends new ones.",
   "events": [
     {
@@ -103,7 +103,7 @@
         "celebi"
       ],
       "how": "Pokémon HOME → complete the FireRed/LeafGreen Pokédex in HOME, then claim in Mystery Gift",
-      "start": null,
+      "start": "2026-10-07",
       "end": null,
       "shiny": false,
       "source": "https://www.serebii.net/events/2026.shtml"
